@@ -1,0 +1,2313 @@
+/* adaptive */
+
+@media screen and (max-width: 1400px) {
+
+.container {
+    padding: 0 2%;
+}
+
+.itemHeader-goroda {
+    margin: 2% 0 40px;
+}
+
+.rmm.style ul li a {
+    padding: 5px 9px;
+	font-size: 19px;
+}
+
+.rmm.style ul li:nth-child(1) a {
+    padding: 5px 10px 5px 0;
+}
+
+.rmm.style ul li:last-child a {
+    padding: 5px 0px 5px 10px;
+}
+
+
+.blok-pervyi-ekran-left h3 {
+    font-size: 18px !important;
+}
+
+.blok-kontakty-item-razdel-left {
+    float: left;
+    width: 100%;
+    margin: 0 0% 30px 0;
+}
+
+.blok-kontakty-item-razdel {
+    padding: 0 0 0px 0;
+}
+
+}
+
+
+@media screen and (max-width: 1350px) {
+
+.logo-title {
+    width: 500px;
+}
+
+.logo-title h1 {
+    font-size: 29px;
+}
+
+}
+
+
+
+
+@media screen and (max-width: 1250px) {
+
+.blok-pervyi-ekran-left .tel p {
+    font-size: 28px !important;
+}
+
+div.blok-mail-top-svyaz {
+    margin: 16px 0 0 0;
+}
+
+}
+
+
+@media screen and (max-width: 1200px) {
+
+.logo-title {
+    margin: 9px 0px 0px 30px;
+}
+
+.itemHeader-goroda {
+    margin: 2% 0 40px;
+}
+
+.blok-telefon-niz {
+    width: 280px;
+    float: left;
+    margin: 0px 0 30px 0;
+}
+
+.blok-telefon-niz .tel {
+    text-align: left;
+    width: auto;
+    float: left;
+    margin: 10px 0px 10px 0px;
+}
+
+.blok-top .mod-vybor-goroda {
+    display: none;
+}
+
+.mod-poisk {
+    margin: 25px 0px 0px 0px;
+}
+
+.perevozka-morg-item-telefon p {
+    font-size: 30px;
+}
+
+.menu-blok 
+{
+    display: none;
+}
+
+.background {
+    display: block;
+}
+
+.logo {
+    margin: 10px 0px 10px 80px;
+}
+
+.logo-grin{
+    margin: 10px 0px 10px 80px;
+}
+
+.logo-grin.last{
+    margin: 10px 0px 10px 20px;
+}
+
+
+
+
+
+.blok-umer-chelovek {
+    float: left;
+    width: 100%;
+    margin: 0px 0 30px 0px;
+	box-sizing: border-box;
+}
+
+.blok-rassrochka-gl {
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0px 0px 0px 0%;
+}
+
+}
+
+
+
+@media screen and (max-width: 1100px) {
+
+.mod-tab-tarify.pohoron {
+    width: 100%;
+	box-sizing: border-box;
+}
+
+.mod-tab-tarify.pohoron h3 {
+    padding: 20px 3%;
+}
+
+.mod-tab-tarify.kremaciya {
+    margin: 30px 0 0 0;
+    width: 100%;
+	box-sizing: border-box;
+}
+
+.mod-tab-tarify.kremaciya h3 {
+    padding: 20px 3%;
+}
+    
+div.itemHeader-kontakty h2 {
+    font-size: 30px;
+}
+    
+.background {
+    top: 25px;
+}
+
+.logo {
+    width: 45px;
+    margin: 10px 0 10px 60px;
+    height: 53px;
+}
+
+.logo-grin {
+    width: 55px;
+    margin: 17px 0 20px 60px;
+    height: 55px;
+}
+
+.logo-grin.last{
+    margin: 17px 0px 20px 10px;
+    width: 55px;
+    height: 55px;
+}
+
+
+.mod-vybor-goroda {
+    margin: 15px 80px 0px 0px;
+}
+
+.vyzvat-agenta {
+    margin: 25px 0px 0px 0px;
+    padding: 10px 10px;
+    font-size: 14px;
+}    
+    
+
+.blok-kontakty-item-razdel ul > li {
+    width: 100%;
+    margin: 0 0% 10px 0;
+}
+
+div.itemList-agent li {
+    width: 23.5%;
+    margin: 0% 2% 2% 0;
+    float: left;
+}
+
+div.itemList-agent li:nth-child(4), 
+div.itemList-agent li:nth-child(8),
+div.itemList-agent li:nth-child(12),
+div.itemList-agent li:nth-child(16) 
+{
+    margin: 0% 0% 2% 0;
+}
+
+div.itemList-agent li:nth-child(odd) {
+    margin: 0 2% 2% 0%;
+}
+
+.perevozka-morg-goroda-right {
+
+}
+
+.mod-poisk {
+    float: left;
+    width: 100%;
+    margin: 0px 0px 10px 0px;
+}
+    
+.mod-poisk input[type="search"] {
+    padding: 7px 10px !important;
+    border: 1px solid #c0573b;
+    border-bottom: 1px solid #c0573b;
+}
+
+.blok-pervyi-ekran-right h2 {
+    max-width: 100%;
+}
+
+.blok-pervyi-ekran-right-min {
+    width: 100%;
+    margin: 0% 0% 20px 0;
+}
+
+.blok-pervyi-ekran-right-min-img {
+    width: 10%;
+}
+
+
+}
+
+
+
+
+
+
+
+@media screen and (max-width: 1060px) {
+
+.blok-pervyi-ekran-left {
+    max-width: 300px;
+    width: auto;
+    padding: 2%;
+    float: none;
+    margin: 2% 0;
+}
+
+.blok-pervyi-ekran-right {
+    float: none;
+    box-sizing: border-box;
+    width: 900px;
+    margin: 2% auto 2%;
+}
+
+
+.mod-gl-shop {
+    font-size: 22px;
+}
+
+div.blok-rasschet-stoimosti-niz h3 {
+    font-size: 26px;
+}
+
+}
+
+
+
+
+@media screen and (max-width: 1000px) {
+
+div.tel h3 {
+    display: none;
+}
+
+div.blok-telefon-niz .tel h3 {
+    display: block;
+}
+
+div.mod-uslugi-item li:nth-child(odd) {
+    width: 49%;
+    margin: 0% 1% 2% 0;
+}
+
+div.mod-uslugi-item li:nth-child(even) {
+    width: 49%;
+    margin: 0% 0% 2% 1%;
+}
+
+
+.blok-telefon-top {
+    float: none;
+    width: 100%;
+    margin: 0px auto 0px auto;
+}
+
+.k2ItemsBlock-tarify-gl-left {
+    width: 68%;
+    margin: 0% 2% 0% 0;
+    float: left;
+}
+
+.k2ItemsBlock-tarify-gl-right {
+    width: 30%;
+    margin: 0% 0% 0% 0;
+    float: left;
+    text-align: right;
+}
+
+div.itemList-tarify li {
+    width: 32.3%;
+    margin: 0% 0.5% 0% 0.5%;
+}
+
+div.menu-infoitem li {
+    width: 24.25%;
+    margin: 0% 1% 1% 0;
+}
+
+div.menu-infoitem li:nth-child(4),
+div.menu-infoitem li:nth-child(8),
+div.menu-infoitem li:nth-child(12),
+div.menu-infoitem li:nth-child(16),
+div.menu-infoitem li:nth-child(20)
+{
+    margin: 0% 0% 1% 0;
+}
+
+div.menu-infoitem li:nth-child(5)
+{
+    margin: 0% 1% 1% 0;
+}
+
+}
+
+
+
+
+@media screen and (max-width: 960px) {
+
+.blok-kontakty-item-left {
+    float: left;
+    width: 100%;
+    margin: 0px 0% 0px 0px;
+}
+
+.blok-kontakty-item-right {
+    float: left;
+    width: 100%;
+    margin: 40px 0px 40px 0%;
+}
+
+div.k2ItemsBlock-novosti li:nth-child(1) {
+    width: 100%;
+    margin: 1% 0% 3% 0;
+}
+
+div.k2ItemsBlock-novosti li {
+    width: 48%;
+    margin: 1% 2% 1% 0;
+}
+
+.perevozka-morg-goroda-left {
+    max-width: 100%;
+    margin: 0% 0% 10px 0%;
+}
+
+.perevozka-morg-goroda-right {
+    box-sizing: border-box;
+    padding: 0%;
+    width: 100%;
+    margin: 0% 0% 0 0%;
+    float: left;
+}
+
+.itemHeader-goroda {
+    background-image: none !important;
+	display: block;
+}
+
+.itemHeader-goroda-left {
+    width: 100%;
+    margin: 0% 0% 0 0%;
+	padding: 40px 5% 40px 5%;
+}
+
+.itemHeader-goroda-right-obshchiy
+{
+    display: flex;
+    width: 100%;
+    float: left;
+}
+
+.itemHeader-goroda-right {
+    width: 20%;
+}
+
+.itemHeader-goroda-right img {
+    margin: 20px auto 20px auto;
+}
+
+div.perevozka-morg-goroda-left h3 {
+    margin: 10px 0 10px;
+}
+
+.perevozka-morg-item-telefon p {
+    font-size: 30px;
+    font-family: OpenSans-Regular, OpenSans-Bold, Calibri light, roboto, Tahoma;
+    margin: 0px 0 10px 0;
+}
+
+.perevozka-morg-goroda {
+    width: 80%;
+}
+
+
+.itemHeader-kladbishcha-morgi-left {
+    width: 100%;
+    margin: 0% 0% 4% 0%;
+    float: left;
+}
+
+div.itemHeader-kladbishcha-morgi-left h2 {
+    font-size: 30px;
+    margin: 10px 0 30px;
+}
+
+.itemHeader-kladbishcha-morgi-right {
+    max-width: 500px;
+	width: auto;
+    float: left;
+	margin: 0% 0% 0 0%;
+}
+
+.itemImageBlock-banner {
+    max-width: 48.5%;
+    margin: 0% 0% 0 3%;
+}
+
+.itemHeader-kladbishcha-morgi-right .itemImageBlock {
+    max-width: 48.5%;
+}
+
+div.blok-rasschet-stoimosti-niz-fon h3 {
+    font-size: 26px;
+}
+
+.blok-adres-top {
+    float: none;
+    width: 100%;
+    margin: 20px auto 20px auto;
+}
+
+div.adres-top h3 {
+    text-align: center !important;
+}
+
+.adres-top {
+    text-align: center !important;
+}
+
+.slaider {
+    background: none;
+}
+
+.blok_menu_left {
+    width: 80%;
+    padding: 1% 10%;
+    margin: 40px 0 0 0;
+}
+
+.sait_left {
+    width: 100%;
+    margin: 0 0% 0 0%;
+}
+
+div.mod-uslugi li {
+    width: 49%;
+    margin: 0% 2% 2% 0;
+}
+
+div.mod-uslugi li:nth-child(odd) {
+    margin: 0 2% 2% 0%;
+}
+
+div.mod-uslugi li:nth-child(even) {
+    margin: 0 0% 2% 0%;
+}
+
+div.itemList-uslugi li {
+    width: 49%;
+    margin: 0% 2% 2% 0;
+}
+
+div.itemList-uslugi li:nth-child(odd) {
+    margin: 0 2% 2% 0%;
+}
+
+div.itemList-uslugi li:nth-child(even) {
+    margin: 0 0% 2% 0%;
+}
+
+.moduleItemTitle-usluga-gl {
+    font-size: 16px;
+}
+
+
+
+.catItemBody-new {
+    float: left;
+    margin: 0px 3% 0px 0px;
+    width: 27%;
+}
+
+.catItemBody-new img{
+    width: 100%;
+}
+
+.catItemHeader-new {
+    float: left;
+    margin: 0px 0px 0px 0px;
+    width: 70%;
+}
+}
+
+
+
+
+@media screen and (max-width: 900px) {
+
+.komlekt-item-right .product_price
+{
+    margin: 0px 0 10px;
+}
+
+.blok-rasschet-stoimosti-niz {
+    margin: 40px 0 0 0;
+}
+
+.blok-umer-chelovek {
+    margin: 0px 0 20px 0;
+}
+
+.podblok-umer-chelovek h3 {
+    font-size: 27px;
+}
+
+.podblok-umer-chelovek {
+    background-size: 7%;
+    background-position: 1% 20%;
+    padding: 10px 10px 10px 10%;
+}
+
+.blok-vazhnaya-informaciya {
+    margin: 20px 0px 0 0;
+    background-size: 7%;
+    background-position: 1% 20%;
+    padding: 10px 10px 10px 10%;
+}
+
+.mod-vstupitelnyi-glavnaya {
+    margin: 40px auto 0;
+}
+
+div.mod-vstupitelnyi-glavnaya h3 {
+    font-size: 22px;
+    margin: 0px 0 20px;
+}
+
+div.mod-otzyvy h3
+{
+    font-size: 22px;
+    margin: 0px 0 40px;
+}
+
+.blok-obratite-vnimanie-top {
+    margin: 40px auto 0px;
+}
+
+.blok-obratite-vnimanie-top h3 {
+    font-size: 22px;
+    margin: 0px 0 20px;
+}
+
+.blok-obratite-vnimanie-t3-col-3blok img {
+    width: 10%;
+    margin: 0 5% 0px 0;
+}
+
+.blok-obratite-vnimanie-t3-col-3blok span {
+    margin: 1% 0 0px;
+}
+
+div.blok-rit-uslugi-mos h3 {
+    font-size: 22px;
+}
+
+.blok-sertifikaty {
+    margin: 40px auto 0px;
+}
+
+div.blok-sertifikaty h3 {
+    font-size: 22px;
+    margin: 0px 0px 20px;
+}
+
+.blok-besplatnye-uchaski {
+    background-size: 7%;
+    background-position: 1% 50%;
+    padding: 5% 2% 5% 10%;
+    margin: 40px 0 0 0;
+	font-size: 17px;
+}
+
+.blok-besplatnye-uchaski-podrobnee {
+    display: none;
+}
+
+.blok-izgotovlenie-pamyatnikov {
+    margin: 20px 0 0 0;
+}
+
+.blok-izgotovlenie-pamyatnikov-info {
+    background-size: 7%;
+    background-position: 1% 20%;
+    padding: 2% 2% 2% 10%;
+}
+
+.blok-izgotovlenie-pamyatnikov-podrobnee {
+    display: none;
+}
+
+.blok-vyibirayut-nas {
+    margin: 40px 0px 0px;
+}
+
+.blok-vyibirayut-nas-left {
+    display: none;
+}
+
+.blok-vyibirayut-nas-right {
+    padding: 2%;
+}
+
+div.blok-vyibirayut-nas-right h3 {
+    font-size: 24px;
+    margin: 10px 0 20px;
+}
+
+
+
+.vyzvat-agenta {
+    display: none;
+}
+
+.amenu .vyzvat-agenta {
+    display: block;
+}
+
+.blok-obratite-vnimanie {
+    display: block;
+    height: 100%;
+    table-layout: auto;
+    margin: 40px auto 0px;
+}
+
+.blok-obratite-vnimanie-t3-col:first-child {
+    width: 100%;
+}
+
+.blok-obratite-vnimanie-t3-col {
+    width: 100%;
+	padding: 0 0px 10px 0;
+	display: block;
+}
+
+.blok-obratite-vnimanie-t3-col:last-child {
+    width: 100%;
+    padding: 0 0px 0 0;
+	float: left;
+}
+
+
+.blok-obratite-vnimanie-t3-col-2blok {
+    margin: 0 2% 0% 0;
+    padding: 0 0 10px 0;
+    height: 50%;
+    width: 49%;
+    float: left;
+}
+
+.blok-obratite-vnimanie-t3-col-2blok.last {
+    margin: 0 0 0% 0;
+    width: 49%;
+    float: left;
+}
+
+.blok-obratite-vnimanie-t3-col-4blok {
+    margin: 0 0 0% 0;
+    padding: 0 0 10px 0;
+    height: auto;
+    display: block;
+    overflow: hidden;
+}
+
+.blok-obratite-vnimanie-t3-col-4blok .blok-obratite-vnimanie-inner {
+    overflow: hidden;
+}
+
+.blok-obratite-vnimanie-t3-col-4blok img {
+    height: auto;
+    width: 40px;
+    float: left;
+    margin: 0 5% 0px 0;
+}
+
+
+.subCategoryContainer-25proc
+{
+    margin: 0.5%;
+	width: 30.3%;
+}
+
+div.k2ItemsBlock-katalog li {
+    width: 30.5%;
+}
+
+}
+
+
+
+
+
+
+@media screen and (max-width: 860px) {
+
+.tel {
+    text-align: left;
+    width: 240px;
+    float: left;
+    margin: 10px 0 10px 0;
+}
+
+.tel.last {
+    text-align: left;
+    width: 240px;
+    float: left;
+    margin: 10px 0 10px 0;
+}
+
+.blok-telefon-top .blok-mail-top-svyaz {
+    display: none;
+}
+
+.blok-telefon-top .perezvonim-title {
+    display: none;
+}
+
+.blok-telefon-niz .perezvonim-title {
+    display: none;
+}
+
+
+}
+
+
+
+
+@media screen and (max-width: 840px) {
+
+
+.blok-tarify-pohoron {
+    box-sizing: border-box;
+    width: 100%;
+    float: left;
+    position: relative;
+    display: table-cell;
+    vertical-align: top;
+    height: 100%;
+    padding: 0%;
+    margin: 0px 0% 2% 0px;
+}
+
+.blok-tarify-pohoron-predlozheniya {
+    margin: 40px 0% 0% 0px;
+    display: block;
+    width: 100%;
+    height: 100%;
+    table-layout: auto;
+}
+
+.blok-predlozheniya-pohoron {
+    box-sizing: border-box;
+    width: 100%;
+    float: left;
+    padding: 0%;
+    margin: 0px 0 0% 0px;
+    position: relative;
+    display: table-cell;
+    vertical-align: top;
+    height: 100%;
+}
+
+.blok-predlozheniya-pohoron {
+    box-sizing: border-box;
+    max-width: 500px;
+    width: auto;
+    float: none;
+    padding: 0%;
+    overflow: auto;
+    clear: both !important;
+    margin: 2% auto 0% auto;
+    position: relative;
+    display: block;
+    vertical-align: top;
+    height: 100%;
+}
+
+.blok-predlozheniya-pohoron-soc {
+    margin: 0% 0% 2% 0px;
+}
+
+.poisk-icon {
+    display: none;
+}
+}
+
+
+
+@media screen and (max-width: 800px) {
+
+.blok-rasschet-stoimosti-niz {
+    background-size: 7.5%;
+    padding: 10px 10px 10px 10%;
+}
+    
+.mod-vybor-goroda {
+    display: none;
+}
+    
+div.box-forma-rashcheta-pohoro .box-modal-content h4 {
+    margin: 0px 0 0px;
+}
+
+.podrazdel-formy-rasccheta-3 {
+    margin: 20px 20px 0px 0;
+    width: 300px;
+    float: left;
+}
+
+.podrazdel-formy-rasccheta-3.last {
+    margin: 20px 0 0px 0;
+    width: 300px;
+    float: left;
+}
+
+div.menu-infoitem li .image-title {
+    font-size: 16px;
+}
+
+div.itemList-agent li {
+    width: 32%;
+    margin: 0% 2% 2% 0;
+    float: left;
+}
+
+
+div.itemList-agent li:nth-child(3), 
+div.itemList-agent li:nth-child(6),
+div.itemList-agent li:nth-child(9),
+div.itemList-agent li:nth-child(12),
+div.itemList-agent li:nth-child(15),
+div.itemList-agent li:nth-child(18) 
+{
+    margin: 0% 0% 2% 0 !important;
+}
+
+div.itemList-agent li:nth-child(odd) {
+    margin: 0 2% 2% 0%;
+}
+
+div.itemList-agent li:nth-child(even) {
+    margin: 0 2% 2% 0%;
+}
+
+div.blok-rasschet-stoimosti-niz-fon h3 {
+    font-size: 20px;
+}
+
+.blok-partnery-niz {
+    margin: 20px 0 10px 0;
+    float: left;
+    width: 100%;
+}
+
+.blok-partnery-niz img {
+    max-width: 200px;
+    height: 50px;
+    margin: 0 20px 10px 0;
+    float: left;
+}
+
+}
+
+
+
+
+@media screen and (max-width: 750px) {
+
+.logo-ritual {
+    width: 15%;
+    float: left;
+    height: auto;
+}
+
+.itemHeader-goroda-right img {
+    margin: 20px auto 20px auto;
+    max-width: 90px;
+}
+
+}
+
+
+@media screen and (max-width: 700px) {
+
+.blok-pervyi-ekran .container {
+    display: block;
+}
+
+.blok-pervyi-ekran-uslugi .container {
+    display: block;
+}
+
+.blok-pervyi-ekran-left {
+    max-width: 100%;
+	padding: 30px 2%;
+}
+
+.blok-pervyi-ekran-right {
+    width: 100%;
+}
+
+.blok-pervyi-ekran-right h2 {
+    font-size: 26px;
+}
+
+.mod-tab-tarify.pohoron h3 {
+    font-size: 22px;
+}
+
+.mod-tab-tarify.kremaciya h3 {
+    font-size: 22px;
+}
+
+.logo-title {
+    width: 300px;
+}
+
+.logo-title h1 {
+    font-size: 20px;
+}
+
+.logo-title p {
+    display: none;
+}
+
+
+.mod-poisk {
+    display: none;
+}
+    
+div.k2ItemsBlock-novosti li {
+    width: 100%;
+    margin: 1% 0% 1% 0;
+}    
+
+div.mod-uslugi-item li:nth-child(odd) {
+    width: 100%;
+    margin: 0% % 2% 0;
+}
+
+div.mod-uslugi-item li:nth-child(even) {
+    width: 100%;
+    margin: 0% 0% 2% 0%;
+}
+
+div.usluga-mod-svg {
+    height: auto;
+    width: 50px;
+    float: left;
+    border-radius: 0px;
+}
+
+.itemHeader-katalog h2
+{
+	display: none;
+}
+
+.itemHeader-katalog-adaptive h2
+{
+	display: block;
+}
+
+div.itemHeader h2 {
+    font-size: 27px;
+}
+
+.podblok-iconki-glavnaya {
+    margin: 1%;
+    width: 47.5%;
+    display: inline-block;
+}
+
+div.k2ItemsBlock-katalog li {
+    width: 48%;
+}
+
+div.itemListCategory h2 {
+    text-align: left !important;
+	font-size: 24px;
+	margin: 30px 0px 20px;
+}
+
+.subCategoryContainer-25proc
+{
+    margin: 1%;
+	width: 47.2%;
+}
+
+div.item-page
+{
+    width: 100%;
+}
+
+.blok-kontakty-niz {
+    float: none;
+    width: 280px;
+    margin: 15px auto 0 auto;
+	clear: both!important;
+}
+
+div.blok-kontakty-niz-telefon p {
+    text-align: center !important;
+}
+
+div.blok-kontakty-niz-adres h3 {
+    text-align: center !important;
+}
+
+div.blok-kontakty-niz-adres {
+    text-align: center !important;
+}
+
+div.blok-kontakty-niz-adres p {
+    text-align: center !important;
+}
+
+div.blok-kontakty-niz-mail p {
+    text-align: center !important;
+}
+
+div.itemHeader h2 {
+
+}
+
+.itemImageBlock-komplekt {
+    width: 100%;
+    float: none;
+    margin: 0 0 0 0;
+}
+
+.komlekt-item-right {
+    width: 100%;
+    float: none;
+    margin: 30px auto 20px auto;
+}
+
+.usloviya-dostavki-item {
+    text-align: center !important;
+}
+
+.usloviya-dostavki-item {
+    text-align: center !important;
+}
+
+.itemContainer-oborud {
+    width: 47.6%;
+}
+
+.share42init
+{
+    width: 155px;
+	margin: 0 auto 10px auto;
+	text-align: center !important;
+}
+
+.cena-item
+{
+    width: 175px;
+	margin: 0 auto 0 auto !important;
+	text-align: center !important;
+}
+
+.komlekt-item-right .zakaz-item
+{
+    width: 172px;
+    margin: 20px auto 40px auto !important;
+    float: none !important;
+
+}
+
+.subCategoryContainer-katalog {
+    width: 47.5%;
+}
+
+.blok-mesengers {
+    width: 100%;
+}
+
+}
+
+
+@media screen and (max-width: 600px) {
+
+.tel {
+    text-align: center;
+    width: 100%;
+    float: left;
+    margin: 10px 0 10px 0;
+}
+
+.tel .custom {
+    text-align: center;
+    width: 100%;
+    float: left;
+    margin: 0px;
+}
+
+.blok-telefon-niz .tel .custom {
+    text-align: left;
+    width: 100%;
+    float: left;
+    margin: 0px;
+}
+
+.blok-rasschet-top {
+    background: rgb(226, 34, 51);
+    float: none;
+    display: inline-block;
+    box-sizing: border-box;
+    width: 300px;
+    margin: 0% auto 0% auto;
+    padding: 9px 0px 9px 10px;
+    cursor: pointer;
+}
+
+.blok-telefon-top {
+    text-align: center;
+}
+    
+    
+div.k2ItemsBlock-novosti li:nth-child(1) {
+    width: 100%;
+    margin: 1% 0% 1% 0;
+}
+    
+div.k2ItemsBlock-novosti li:nth-child(1) .moduleItemIntrotext-novosti {
+    width: 20%;
+    margin: 0 5% 0 0;
+}
+
+div.k2ItemsBlock-novosti li:nth-child(1) .moduleItemInfo-novosti {
+    width: 75%;
+}
+
+div.k2ItemsBlock-novosti li:nth-child(1) .moduleItemText-novosti {
+    display: none;
+}
+
+.itemHeader-goroda {
+}
+
+div.itemHeader-goroda-left h2 {
+    font-size: 30px;
+    margin: 0px 0 30px;
+}
+    
+.blok_menu_left {
+    width: 100%;
+    padding: 1% 0%;
+    margin: 40px 0 0 0;
+}
+    
+.box-forma-rashcheta-pohoro {
+    margin: 0px 0px 20px;
+}
+    
+.menu-tarify.item {
+    margin: 10px 0 40px;
+}
+
+.menu-tarify .menu li {
+    min-width: 100%;
+}
+
+.menu-tarify .menu li img {
+    height: auto;
+    width: 8%;
+    margin: 0 4% 0px 0;
+}
+
+.menu-tarify .menu li .image-title {
+    text-align: left;
+    width: 88%;
+    margin: 0px auto 0px auto;
+    display: table;
+    height: auto;
+}
+    
+div.box-forma-rashcheta-pohoro .box-modal-content h4 {
+    font-size: 17px;
+}
+
+div.box-forma-rashcheta-pohoro .box-modal-content .razdel-formy-rasccheta span {
+    font-size: 14px;
+    color: #808080;
+}
+    
+.podrazdel-formy-rasccheta-3 {
+    margin: 20px 0px 0px 0;
+    width: 100%;
+    float: left;
+}
+
+.podrazdel-formy-rasccheta-3.last {
+    margin: 20px 0 0px 0;
+    width: 100%;
+    float: left;
+}
+
+div.itemList-agent li {
+    width: 49%;
+    margin: 0% 2% 2% 0;
+    float: left;
+}
+
+div.itemList-agent li:nth-child(odd) {
+    margin: 0 2% 2% 0% !important;
+}
+
+div.itemList-agent li:nth-child(even) {
+    margin: 0 0% 2% 0% !important;
+}
+
+div.itemList-tarify li {
+    width: 49%;
+    margin: 0% 0.5% 0% 0.5%;
+}
+
+div.blok-rasschet-stoimosti-niz-fon h3 {
+    font-size: 18px;
+}
+
+.blok-besplatnye-uchaski {
+    margin: 2.5% 0 0 0;
+}
+
+.blok-izgotovlenie-pamyatnikov {
+    margin: 2.5% 0 0 0;
+}
+
+.blok-umer-chelovek {
+    margin: 0 0 20px 0;
+}
+
+.blok-vazhnaya-informaciya {
+    margin: 2.5% 0px 0 0;
+    background-size: 7%;
+    background-position: 1% 10%;
+    padding: 10px 10px 10px 10%;
+}
+
+.blok-obratite-vnimanie-t3-col-3blok img {
+    width: 20%;
+}
+
+.podblok-umer-chelovek h3 {
+    font-size: 20px;
+	margin: 0px 0px 5px 0px;
+}
+
+.podblok-umer-chelovek p {
+    font-size: 15px;
+}
+
+.blok-vazhnaya-informaciya h3 {
+    font-size: 20px;
+	margin: 0px 0px 10px 0px;
+}
+
+.blok-izgotovlenie-pamyatnikov-info 
+{
+    line-height: 120%;
+    font-size: 15px;
+}
+
+.blok-izgotovlenie-pamyatnikov-info span {
+    font-size: 20px;
+}
+
+.blok-pervyi-ekran-left h3 {
+    font-size: 18px;
+}
+
+.blok-pervyi-ekran-left-liniya {
+    margin: 20px 0px 20px;
+}
+
+.mod-uslugi {
+    margin: 30px 0;
+}
+
+div.mod-uslugi li {
+    width: 100%;
+    margin: 0% 0% 2% 0;
+}
+
+div.mod-uslugi li:nth-child(odd) {
+    margin: 0 0% 2% 0%;
+}
+
+div.mod-uslugi li:nth-child(even) {
+    margin: 0 0% 2% 0%;
+}
+
+div.itemList-uslugi li {
+    width: 100%;
+    margin: 0% 0% 2% 0;
+}
+
+div.itemList-uslugi li:nth-child(odd) {
+    margin: 0 0% 2% 0%;
+}
+
+div.itemList-uslugi li:nth-child(even) {
+    margin: 0 0% 2% 0%;
+}
+
+div.usluga-mod-svg {
+    border-radius: 0;
+    height: auto;
+    width: 45px;
+    float: left;
+}
+
+.podblok-banner-subslaid {
+    margin: 2% 1%;
+    float: left;
+    width: 98%;
+}
+
+.slaider
+{
+    display: none;
+}
+
+.poisk-icon {
+    display: none;
+
+}
+
+
+.catItemBody-new {
+    float: none;
+    margin: 0px auto 0px auto;
+    width: 200px;
+}
+
+.catItemHeader-new {
+    float: none;
+    margin: 15px auto 0px auto;
+    width: 100%;
+	text-align: center;
+}
+
+.catItemTitle-new {
+    text-align: center;
+}
+
+.blok-niz-oficial {
+    font-size: 15px;
+    margin: 20px 0px 20px;
+    padding: 0px 0px 25px;
+}
+
+div.menu-infoitem li {
+    width: 32.65%;
+    margin: 0% 1% 1% 0;
+}
+
+div.menu-infoitem li:nth-child(3),
+div.menu-infoitem li:nth-child(6),
+div.menu-infoitem li:nth-child(9),
+div.menu-infoitem li:nth-child(12),
+div.menu-infoitem li:nth-child(15),
+div.menu-infoitem li:nth-child(18),
+div.menu-infoitem li:nth-child(21),
+div.menu-infoitem li:nth-child(24),
+div.menu-infoitem li:nth-child(27),
+div.menu-infoitem li:nth-child(30)
+{
+    margin: 0% 0% 1% 0 !important;
+}
+
+div.menu-infoitem li:nth-child(even) {
+    margin: 0 1% 1% 0%;
+}
+
+.blok-obratite-vnimanie-inner {
+    width: 100%;
+}
+
+}
+
+
+
+
+@media screen and (max-width: 550px) {
+
+.itemContainer-oborud {
+    width: 97%;
+    margin: 1.5% 1.2%;
+}
+
+.arcticmodal-container_i2 {
+    padding: 0 2% !important;
+    margin: 0;
+    border: 0;
+    vertical-align: middle;
+}
+
+.box-modal {
+    padding: 20px 5% 20px !important;
+}
+
+
+.subCategoryContainer-katalog {
+    width: 100%;
+    margin: 1.5% 0% 1.5% 0%;
+    border: none;
+    border-bottom: 1px solid #eaf2f4;
+    border-radius: 0px;
+}
+	
+.blok-obratite-vnimanie-t3-col-4blok .blok-obratite-vnimanie-inner span {
+    font-size: 18px;
+}
+
+div.blok-vyibirayut-nas-right h3 {
+    font-size: 20px;
+}	
+	
+}
+
+
+
+@media screen and (max-width: 500px) {
+
+.itemHeader-goroda-right {
+    display: none;
+}
+
+.perevozka-morg-goroda {
+    width: 100%;
+	padding: 20px 5%;
+}
+
+}
+
+
+
+
+@media screen and (max-width: 480px) {
+
+.mod-knopki {
+    width: 300px;
+    margin: 40px auto 0px;
+}
+
+.mod-knopka-vse-otzyvy {
+    margin: 0px 0px 20px 0px;
+    width: 100%;
+}
+
+.mod-knopka-ostavit-otzyv {
+    width: 100%;
+    margin: 0px 0px 0px 0px;
+}
+
+.blok-rasschet-stoimosti-niz {
+    background-size: 12%;
+    padding: 10px 10px 10px 15%;
+}
+
+div.blok-rasschet-stoimosti-niz h3 {
+    font-size: 19px;
+}
+
+div.box-forma-rashcheta-pohoro h4 {
+    font-size: 24px;
+    margin: 30px 0px 20px;
+}
+
+.itemHeader-agent h2 {
+    text-align: center;
+}
+
+.itemImageBlock-agent {
+    max-width: 350px;
+    float: none;
+    margin: 0 auto 0 auto;
+}
+
+.agent-item-right .cat-Tabelynyynomep-item {
+    text-align: center;
+}
+
+.zakaz-item-agent {
+    margin: 20px auto 40px auto;
+    float: none;
+    width: 225px;
+}
+
+.blok-item-agent-telefon {
+    margin: 0px 0px 40px 0px;
+    width: 100%;
+	text-align: center;
+	box-sizing: border-box;
+}
+
+.blok-item-agent-telefon h3 {
+    text-align: center;
+}
+
+.agent-telefon p {
+    text-align: center;
+}
+
+.tabs label .tab-title {
+    float: left;
+    font-size: 0px;
+}
+
+.tabs label img {
+    margin: 0px 0px 0px 0 !important;
+}
+
+.background {
+    top: 16px;
+}
+
+.logo {
+    width: 35px;
+    margin: 10px 0 10px 65px;
+    height: 42px;
+}
+
+.logo-grin {
+    width: 45px;
+    margin: 12px 0 12px 60px;
+    height: 45px;
+}
+
+.logo-grin.last {
+    width: 45px;
+    margin: 12px 0 12px 10px;
+    height: 45px;
+}
+
+
+.logo-title {
+    margin: 10px 0px 0px 20px;
+    font-size: 15px;
+    max-width: 190px;
+    float: left;
+}
+
+.logo-title h1 {
+    font-size: 16px;
+}
+
+
+.subCategoryContainer-25proc
+{
+    margin: 10px auto;
+	width: 98%;
+}
+
+.moduleItemTitle-usluga-gl {
+    font-size: 20px;
+}
+
+.mod-tarif-item-Kpatkoeopisanie {
+    display: none;
+}
+
+.moduleItemTitle-title-tarif-primechanie {
+    display: none;
+}
+
+.k2ItemsBlock-tarify-gl-left {
+    width: 170px;
+    margin: 0% 0% 0% 0;
+}
+
+.mod-tarif-item-cena {
+    font-size: 18px;
+}
+
+.blok-tarify-cat-stoimost .mod-tarif-item-cena {
+    font-size: 30px;
+}
+
+.mod-tarif-item-rassrochka-cena {
+    font-size: 16px;
+}
+
+.k2ItemsBlock-tarify-gl-right {
+    width: 40%;
+    margin: 0% 0% 0% 0;
+    float: right;
+    text-align: right;
+}
+
+.moduleItemTitle-title-tarif {
+    font-size: 18px;
+    margin: 0px 0 0px;
+	height: 77px;
+    display: table;
+}
+
+.moduleItemTitle-title-tarif div {
+    vertical-align: middle;
+    display: table-cell;
+}
+
+}
+
+
+
+@media screen and (max-width: 450px) {
+
+div.itemList-tarify li {
+    width: 100%;
+    margin: 0% 0% 0% 0%;
+}
+
+.blok-pervyi-ekran-right {
+    float: none;
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0% auto 2%;
+}
+
+
+
+.moduleItemTitle-novosti {
+    width: 100%;
+    float: none;
+    font-weight: 300;
+    text-align: left;
+    height: auto;
+    font-size: 14px !important;
+    line-height: 120%;
+    color: #000;
+	margin: 5px 0;
+}
+
+div.mod-novosti h3 {
+    text-align: center;
+}
+
+.form-horizontal .controls {
+    margin-left: 0 !important;
+}
+
+.blok-obratite-vnimanie-t3-col-2blok {
+    margin: 0 0% 0% 0;
+    padding: 0 0 10px 0;
+    height: 50%;
+    width: 100%;
+    float: left;
+}
+
+.blok-obratite-vnimanie-t3-col-2blok.last {
+    margin: 0 0 0% 0;
+	padding: 0 0 10px 0;
+    width: 100%;
+    float: left;
+}
+
+.mod-gl-shop {
+    font-size: 20px;
+}
+
+div.menu-infoitem li {
+    width: 49%;
+    margin: 0% 2% 2% 0;
+}
+
+div.menu-infoitem li:nth-child(odd) {
+    margin: 0 2% 2% 0% !important;
+}
+
+div.menu-infoitem li:nth-child(even) {
+    margin: 0 0% 2% 0%;
+}
+
+div.menu-infoitem li .image-title {
+    font-size: 17px;
+}
+
+.rutegra {
+    float: right;
+    text-align: left;
+    margin: 15px 0 10px 0;
+    width: 112px;
+    font-family: OpenSans-Bold, Calibri light, roboto, Tahoma;
+    font-size: 24px;
+    font-weight: 700;
+    color: #082b08;
+}
+
+}
+
+
+
+@media screen and (max-width: 400px) {
+    
+.logo-grin {
+    width: 40px;
+    margin: 15px 0 10px 50px;
+    height: 40px;
+}
+
+.logo-grin.last {
+    width: 40px;
+    margin: 15px 0 10px 5px;
+    height: 40px;
+}
+
+.logo-title {
+    margin: 10px 0px 0px 10px;
+    font-size: 13px;
+    max-width: 165px;
+    float: left;
+}
+
+.logo-title h1 {
+    font-size: 15px;
+}
+
+div.itemList-agent li {
+    width: 100%;
+    margin: 0% 0% 2% 0;
+    float: left;
+}
+
+div.itemList-agent li:nth-child(odd) {
+    margin: 0 0% 2% 0% !important;
+}
+
+div.itemList-agent li:nth-child(even) {
+    margin: 0 0% 2% 0% !important;
+}
+
+.logo-ritual {
+    width: 60px;
+    float: left;
+    height: auto;
+}
+
+.blok-pervyi-ekran-left h3 {
+    max-width: 100%;
+    margin: 20px 0 0 0%;
+}
+
+.blok-pervyi-ekran-left h2 {
+    font-size: 22px;
+    font-family: OpenSans-Regular, Arial, Verdana;
+    font-weight: 400;
+    line-height: 120%;
+    color: #fff;
+    z-index: 1;
+    position: relative;
+    float: left;
+    max-width: 400px;
+    margin: 0px 0px 20px;
+}
+
+.zakazat-online {
+    margin: 20px 0px 0 0;
+}
+
+.blok-pervyi-ekran-right-100-left {
+    width: 33%;
+    padding: 3%;
+    font-size: 22px;
+}
+
+.blok-pervyi-ekran-right-100-right {
+    width: 67%;
+}
+
+.blok-pervyi-ekran-right-100-top h3 {
+    font-size: 24px;
+}
+
+div.k2ItemsBlock-katalog li {
+    width: 98%;
+}
+
+.mainmenu-niz {
+    margin: 10px auto 10px auto;
+    float: none;
+	width: 100%;
+}
+
+.niz-2 {
+    float: none;
+}
+
+.blok-pervyi-ekran-right-100-bottom span {
+    font-size: 12px;
+}
+
+div.blok-obratite-vnimanie-top p {
+    font-size: 17px;
+}
+
+}
+
+
+
+@media screen and (max-width: 380px) {
+
+.blok-telefon-niz {
+    width: 100%;
+}
+    
+.menu-tarify .menu li .image-title {
+    font-size: 14px;
+}
+
+.blok-partnery-niz img {
+    max-width: 130px;
+    height: 40px;
+    margin: 0 20px 10px 0;
+    float: left;
+}
+
+.blok-soc-karta h3 {
+    font-size: 15px;
+}
+.blok-voen-pohorony h3 {
+    font-size: 15px;
+}
+
+
+.blok-pervyi-ekran-right-100-top h3 {
+    font-size: 22px;
+}
+
+.blok-pervyi-ekran-right-100-left {
+    width: 37%;
+}
+
+.blok-pervyi-ekran-right-100-right {
+    width: 63%;
+}
+
+.blok-pervyi-ekran-right-100-bottom span {
+    font-size: 11px;
+    margin: 0% 4% 0% 0;
+}
+
+.zakazat-online {
+    font: 17px OpenSans-Regular, Arial;
+    margin: 20px 0px 0 0;
+    background-size: 40px;
+    background-position: 2% 55%;
+    padding: 12px 10px 12px 60px;
+    float: left;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+}
+
+
+
+
+
+@media screen and (max-width: 350px) {
+
+.itemHeader-goroda {
+    margin: 10px 0 20px;
+}
+
+div.itemHeader-goroda-left h2 {
+    font-size: 24px;
+    margin: 0px 0 30px;
+}
+
+div.itemHeader-goroda-left h3 {
+    font-size: 20px;
+    margin: 30px 0 30px;
+}
+
+.mod-uslugi-item {
+    margin: 20px 0 40px;
+}
+
+.itemHeader-katalog-adaptive h2 {
+    margin: 20px 0 20px;
+}
+
+.Category-title h2 {
+    font-size: 24px;
+    margin: 20px 0 20px;
+}
+
+div.tel h3 {
+    font-size: 12px !important;
+}
+
+
+
+.breadcrumbs
+{
+    display: none;
+}
+
+.copyrights {
+    float: none;
+    width: 100%;
+    margin: 20px auto 0 auto;
+}
+
+
+.pull-right {
+    float: none!important;
+	width: 148px;
+    margin: 20px auto 0 auto;
+}
+
+.niz-1 {
+    float: none;
+    text-align: left;
+    margin: 0px auto 0px auto;
+    width: 100px;
+}
+
+span.itemDateCreated {
+    margin: 15px 0 0 0;
+}
+
+
+
+
+
+
+
+div.mail-top {
+    margin: 5px 0 20px 0px;
+}
+
+div.itemHeader h2 {
+    font-size: 20px;
+    margin: 20px 0 25px;
+    font-weight: 400;
+}
+
+div.itemListCategory h2 {
+    margin: 25px 0 25px;
+}
+}
+
+
+@media screen and (max-width: 340px) {
+
+
+
+.logo-grin {
+    width: 35px;
+    margin: 10px 0 10px 50px;
+    height: 35px;
+}
+
+.logo-grin.last {
+    width: 35px;
+    margin: 10px 0 10px 5px;
+    height: 35px;
+}
+
+.logo-title {
+    margin: 10px 0px 0px 10px;
+    font-size: 13px;
+    max-width: 165px;
+    float: left;
+}
+
+}
+
+
+
+
+@media screen and (max-width: 320px) {
+
+.zakaz-box {
+    float: none;
+    margin: 5% auto;
+    width: 280px;
+    padding: 4% 15px;
+}
+
+
+}
+
+
+
+
+
+
+
+/* menu kataloga */
+
+@media screen and (max-width: 750px) {
+div.mod-katalog-menu li {
+    width: 30.5%;
+    margin: 0 1% 0 1%;
+}
+}
+
+@media screen and (max-width: 500px) {
+div.mod-katalog-menu li {
+    width: 47.5%;
+    margin: 1%;
+}
+}
+
+@media screen and (max-width: 400px) {
+div.mod-katalog-menu li {
+    width: 98%;
+    margin: 1%;
+}
+}
+
+
+
+
+
+
+
+
+
+
+/* pereklyuchenie kataloga */
+
+@media screen and (max-width: 960px) {
+
+
+
+
+
+
+}
+
+
+@media screen and (max-width: 800px) {
+
+div.itemContainer-oborud.itemContainerLast.list-view .catItem-oborudovanie-img {
+    text-align: center;
+    display: table;
+    float: left;
+    width: 25%;
+    height: 200px;
+}
+
+div.itemContainer-oborud.itemContainerLast.list-view .catItem-oborudovanie-img img {
+    border-radius: 3px;
+    max-height: 200px;
+    width: auto;
+    height: auto;
+}
+
+div.itemContainer-oborud.itemContainerLast.list-view .k2store-product-info {
+    width: 95%;
+    margin: 0 0 0 5%;
+    float: left;
+}
+
+div.itemContainer-oborud.itemContainerLast.list-view .k2store-product-info .product_sku {
+    margin: 0px 0% 0px;
+    width: 100%;
+    text-align: left;
+}
+
+div.itemContainer-oborud.itemContainerLast.list-view .k2store-product-info .blok-product_price {
+    text-align: left;
+    width: 100%;
+    margin: 0;
+}
+
+div.itemContainer-oborud.itemContainerLast.list-view .catItem-katalog-blok-titl-cena-more {
+    display: block;
+    float: left;
+    width: 75%;
+}
+
+div.itemContainer-oborud.itemContainerLast.list-view div.catItemHeader-oborudovanie {
+    width: 95%;
+    margin: 0px auto 0px 5%;
+    display: table;
+    height: 120px;
+}
+
+div.itemContainer-oborud.itemContainerLast.list-view div.cena-cat-item {
+    font-size: 28px;
+    margin: 0px 0 20px 5%;
+    height: 40px;
+    text-align: left;
+    width: 95%;
+}
+
+}
+
+
+@media screen and (max-width: 600px) {
+
+div.itemContainer-oborud.itemContainerLast.list-view .catItem-oborudovanie-img {
+    text-align: center;
+    display: block;
+    float: left;
+    width: 40%;
+}
+
+div.itemContainer-oborud.itemContainerLast.list-view .catItem-katalog-blok-titl-cena-more {
+    display: block;
+    float: left;
+    width: 60%;
+}
+
+}
+
+@media screen and (max-width: 400px) {
+
+div.itemContainer-oborud.itemContainerLast.list-view .catItem-oborudovanie-img {
+    width: 100%;
+    margin: 0 auto;
+    float: none;
+    display: table;
+    height: 320px;
+    text-align: center;
+}
+
+
+div.itemContainer-oborud.itemContainerLast.list-view .catItem-oborudovanie-img img {
+    border-radius: 0px 0 0 0px;
+    max-height: 320px;
+    margin: 0 auto;
+}
+
+div.itemContainer-oborud.itemContainerLast.list-view .catItem-katalog-blok-titl-cena-more {
+    width: 100%;
+}
+
+div.itemContainer-oborud.itemContainerLast.list-view div.catItemHeader-oborudovanie {
+    width: 100%;
+    margin: 0px auto 0px 0%;
+    display: table;
+	text-align: center;
+    height: 120px;
+}
+
+div.itemContainer-oborud.itemContainerLast.list-view .k2store-product-info {
+    width: 100%;
+    margin: 0 0 20px 0%;
+    float: left;
+}
+
+div.itemContainer-oborud.itemContainerLast.list-view .k2store-product-info .product_sku {
+    margin: 0px 0% 0px;
+    text-align: center;
+}
+
+div.itemContainer-oborud.itemContainerLast.list-view .k2store-product-info .blok-product_price {
+    text-align: center;
+}
+
+div.itemContainer-oborud.itemContainerLast.list-view div.cena-cat-item {
+    font-size: 28px;
+    margin: 0px 0 20px 0%;
+    height: 40px;
+    text-align: center;
+    width: 100%;
+}
+
+}
+
+
+@media screen and (max-width: 700px) {
+
+.product-view-button {
+    margin: 1% auto;
+    width: 80px;
+    float: none;
+}
+
+.itemContainer-oborud.itemContainerLast.grid-view, .itemContainer-oborud.itemContainerLast {
+    width: 45.6%;
+    margin: 1% 1%;
+}
+
+}
+
+
+@media screen and (max-width: 550px) {
+
+.itemContainer-oborud.itemContainerLast.grid-view, .itemContainer-oborud.itemContainerLast {
+    width: 102%;
+    margin: 1.5% -0% 1.5% -2%;
+    border: none;
+    border-bottom: 1px solid #eaf2f4;
+    border-radius: 0px;
+}
+
+div.itemContainer-oborud.itemContainerLast.list-view
+{
+    float: none;
+    padding: 1%;
+    box-sizing: border-box;
+    width: 100%;
+    margin: 1.5% 0% 1.5% 0%;
+    border: none;
+    border-bottom: 1px solid #eaf2f4;
+    border-radius: 0px;
+}
+
+}
+
+@media screen and (max-width: 450px) {
+
+div.box-modal {
+    width: 100%;
+}
+
+.arcticmodal-container_i2 {
+    padding: 5% !important;
+}
+
+
+.blok-error-item-title {
+    font-size: 5em !important;
+}
+
+.blok-error-item-opisanie h1 {
+    font-size: 17px;
+}
+
+}
+
+
+
+@media screen and (max-width: 400px) {
+
+.moduleItemTitle-usluga-gl {
+    font-size: 18px;
+}
+
+}
+
+

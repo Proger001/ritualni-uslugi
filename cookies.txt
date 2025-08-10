@@ -1,0 +1,6 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+host-demo.ru	TRUE	/	FALSE	1999999999	98093f7c3b449f3f0216ae9563016070	h0iht26g8ipdji5tt017o75emm
+.yandex.ru	TRUE	/	FALSE	1999999999	bh	YP/czcQGah7cyuH/CJLYobEDn8/h6gP7+vDnDev//fYPvPfNhwg=
+mc.yandex.ru	TRUE	/	FALSE	1999999999	SameSite	None
+

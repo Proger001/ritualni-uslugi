@@ -1,0 +1,111 @@
+HTTrack3.49-2+htsswf+htsjava launched on Wed, 06 Aug 2025 18:01:29 at https://host-demo.ru +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "ru, en, *" https://host-demo.ru -O1 "C:\copysite\Uslugi" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+18:01:30	Warning: 	File not parsed, looks like binary: https://host-demo.ru/robots.txt
+18:02:36	Warning: 	File https://host-demo.ru/templates/ritual77/svg/close.svg converted from UCS2 to UTF-8 (old size: 1580 bytes, new size: 796 bytes)
+18:02:36	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/templates/ritual77/svg/close.svg
+18:07:45	Warning: 	File https://host-demo.ru/templates/ritual77/svg/menu.svg converted from UCS2 to UTF-8 (old size: 1752 bytes, new size: 882 bytes)
+18:07:45	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/templates/ritual77/svg/menu.svg
+18:07:45	Warning: 	File https://host-demo.ru/templates/ritual77/svg/logo.svg converted from UCS2 to UTF-8 (old size: 13932 bytes, new size: 6972 bytes)
+18:07:45	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/templates/ritual77/svg/logo.svg
+18:07:51	Warning: 	File https://host-demo.ru/templates/ritual77/svg/rasschet-bel.svg converted from UCS2 to UTF-8 (old size: 3838 bytes, new size: 1925 bytes)
+18:07:51	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/templates/ritual77/svg/rasschet-bel.svg
+18:07:51	Warning: 	File https://host-demo.ru/templates/ritual77/svg/sale.svg converted from UCS2 to UTF-8 (old size: 11172 bytes, new size: 5592 bytes)
+18:07:51	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/templates/ritual77/svg/sale.svg
+18:07:51	Warning: 	File https://host-demo.ru/templates/ritual77/svg/rasschet.svg converted from UCS2 to UTF-8 (old size: 3742 bytes, new size: 1877 bytes)
+18:07:51	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/templates/ritual77/svg/rasschet.svg
+18:07:51	Warning: 	File https://host-demo.ru/templates/ritual77/svg/partner-5.svg converted from UCS2 to UTF-8 (old size: 34560 bytes, new size: 17286 bytes)
+18:07:51	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/templates/ritual77/svg/partner-5.svg
+18:07:51	Warning: 	File https://host-demo.ru/images/uslugi/zahoronenie.svg converted from UCS2 to UTF-8 (old size: 3532 bytes, new size: 1772 bytes)
+18:07:51	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/images/uslugi/zahoronenie.svg
+18:07:51	Warning: 	File https://host-demo.ru/images/uslugi/mesto-na-kladbishche.svg converted from UCS2 to UTF-8 (old size: 3028 bytes, new size: 1520 bytes)
+18:07:51	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/images/uslugi/mesto-na-kladbishche.svg
+18:07:51	Warning: 	File https://host-demo.ru/images/uslugi/documenty.svg converted from UCS2 to UTF-8 (old size: 2634 bytes, new size: 1323 bytes)
+18:07:51	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/images/uslugi/documenty.svg
+18:07:51	Warning: 	File https://host-demo.ru/images/uslugi/kremaciya.svg converted from UCS2 to UTF-8 (old size: 3578 bytes, new size: 1795 bytes)
+18:07:51	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/images/uslugi/kremaciya.svg
+18:07:51	Warning: 	File https://host-demo.ru/images/uslugi/gruz-200.svg converted from UCS2 to UTF-8 (old size: 3562 bytes, new size: 1787 bytes)
+18:07:51	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/images/uslugi/gruz-200.svg
+18:07:51	Warning: 	File https://host-demo.ru/images/uslugi/lgoty.svg converted from UCS2 to UTF-8 (old size: 3830 bytes, new size: 1921 bytes)
+18:07:51	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/images/uslugi/lgoty.svg
+18:07:51	Warning: 	File https://host-demo.ru/templates/ritual77/svg/status.svg converted from UCS2 to UTF-8 (old size: 10258 bytes, new size: 5135 bytes)
+18:07:51	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/templates/ritual77/svg/status.svg
+18:07:51	Warning: 	File https://host-demo.ru/templates/ritual77/svg/opyt.svg converted from UCS2 to UTF-8 (old size: 6504 bytes, new size: 3258 bytes)
+18:07:51	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/templates/ritual77/svg/opyt.svg
+18:07:51	Warning: 	File https://host-demo.ru/templates/ritual77/svg/poryadochnost.svg converted from UCS2 to UTF-8 (old size: 9280 bytes, new size: 4646 bytes)
+18:07:51	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/templates/ritual77/svg/poryadochnost.svg
+18:10:07	Error: 	"Not Found" (404) at link https://host-demo.ru/?Itemid=333 (from https://host-demo.ru/)
+18:10:07	Warning: 	Link https://host-demo.ru/html/obrabotka.html not scanned (follow robots meta tag)
+18:10:07	Warning: 	File not parsed, looks like binary: https://host-demo.ru/templates/ritual77/fonts/open_sans_regular.woff2
+18:10:07	Error: 	"Not Found" (404) at link https://host-demo.ru/templates/ritual77/fonts/open_sans_regular.woff (from https://host-demo.ru/templates/ritual77/css/template.css?425ab8baf7bb6af0da4c4f26e5fa318e)
+18:10:07	Warning: 	File not parsed, looks like binary: https://host-demo.ru/templates/ritual77/fonts/open-sans-bold.woff2
+18:10:07	Warning: 	File https://host-demo.ru/templates/ritual77/svg/mail.svg converted from UCS2 to UTF-8 (old size: 2262 bytes, new size: 1137 bytes)
+18:10:07	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/templates/ritual77/svg/mail.svg
+18:10:07	Warning: 	File https://host-demo.ru/templates/ritual77/svg/tel.svg converted from UCS2 to UTF-8 (old size: 3822 bytes, new size: 1917 bytes)
+18:10:07	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/templates/ritual77/svg/tel.svg
+18:10:07	Warning: 	File https://host-demo.ru/templates/ritual77/svg/udalenno.svg converted from UCS2 to UTF-8 (old size: 2978 bytes, new size: 1495 bytes)
+18:10:07	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/templates/ritual77/svg/udalenno.svg
+18:10:07	Warning: 	File https://host-demo.ru/templates/ritual77/svg/rassrochka.svg converted from UCS2 to UTF-8 (old size: 4346 bytes, new size: 2179 bytes)
+18:10:07	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/templates/ritual77/svg/rassrochka.svg
+18:10:07	Warning: 	File https://host-demo.ru/templates/ritual77/svg/svecha.svg converted from UCS2 to UTF-8 (old size: 7914 bytes, new size: 3963 bytes)
+18:10:07	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/templates/ritual77/svg/svecha.svg
+18:10:07	Warning: 	File https://host-demo.ru/templates/ritual77/svg/vazhno.svg converted from UCS2 to UTF-8 (old size: 2424 bytes, new size: 1218 bytes)
+18:10:07	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/templates/ritual77/svg/vazhno.svg
+18:10:07	Warning: 	File https://host-demo.ru/templates/ritual77/svg/tel-red.svg converted from UCS2 to UTF-8 (old size: 3550 bytes, new size: 1781 bytes)
+18:10:07	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/templates/ritual77/svg/tel-red.svg
+18:10:07	Error: 	"Not Found" (404) at link https://host-demo.ru/templates/ritual77/images/remove-roll.png (from https://host-demo.ru/templates/ritual77/css/template.css?425ab8baf7bb6af0da4c4f26e5fa318e)
+18:10:07	Error: 	"Not Found" (404) at link https://host-demo.ru/templates/ritual77/images/vmenu-arrow.png (from https://host-demo.ru/templates/ritual77/css/template.css?425ab8baf7bb6af0da4c4f26e5fa318e)
+18:10:07	Error: 	"Not Found" (404) at link https://host-demo.ru/templates/ritual77/images/bg-soc-karta.jpg (from https://host-demo.ru/templates/ritual77/css/template.css?425ab8baf7bb6af0da4c4f26e5fa318e)
+18:10:07	Error: 	"Not Found" (404) at link https://host-demo.ru/templates/ritual77/images/bg-voen-pohorony.jpg (from https://host-demo.ru/templates/ritual77/css/template.css?425ab8baf7bb6af0da4c4f26e5fa318e)
+18:10:07	Warning: 	File https://host-demo.ru/templates/ritual77/svg/msk.svg converted from UCS2 to UTF-8 (old size: 30114 bytes, new size: 15063 bytes)
+18:10:07	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/templates/ritual77/svg/msk.svg
+18:10:07	Error: 	"Not Found" (404) at link https://host-demo.ru/templates/ritual77/images/bg-pamyatniki.jpg (from https://host-demo.ru/templates/ritual77/css/template.css?425ab8baf7bb6af0da4c4f26e5fa318e)
+18:10:07	Warning: 	File https://host-demo.ru/templates/ritual77/svg/zahoronenie.svg converted from UCS2 to UTF-8 (old size: 3532 bytes, new size: 1772 bytes)
+18:10:07	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/templates/ritual77/svg/zahoronenie.svg
+18:10:07	Error: 	"Not Found" (404) at link https://host-demo.ru/templates/ritual77/images/bg-dom.jpg (from https://host-demo.ru/templates/ritual77/css/template.css?425ab8baf7bb6af0da4c4f26e5fa318e)
+18:10:07	Error: 	"Not Found" (404) at link https://host-demo.ru/templates/ritual77/images/bg-dacha.jpg (from https://host-demo.ru/templates/ritual77/css/template.css?425ab8baf7bb6af0da4c4f26e5fa318e)
+18:10:07	Warning: 	File https://host-demo.ru/templates/ritual77/img/icon/zaxr.svg converted from UCS2 to UTF-8 (old size: 4096 bytes, new size: 2054 bytes)
+18:10:07	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/templates/ritual77/img/icon/zaxr.svg
+18:10:07	Warning: 	File https://host-demo.ru/templates/ritual77/img/icon/krem.svg converted from UCS2 to UTF-8 (old size: 4052 bytes, new size: 2032 bytes)
+18:10:07	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/templates/ritual77/img/icon/krem.svg
+18:10:07	Warning: 	File https://host-demo.ru/templates/ritual77/img/icon/minus.svg converted from UCS2 to UTF-8 (old size: 1550 bytes, new size: 781 bytes)
+18:10:07	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/templates/ritual77/img/icon/minus.svg
+18:10:07	Error: 	"Not Found" (404) at link https://host-demo.ru/templates/ritual77/fonts/ionicons.eot?v=1.5.2 (from https://host-demo.ru/templates/ritual77/css/ionicons.min.css)
+18:10:07	Error: 	"Not Found" (404) at link https://host-demo.ru/templates/ritual77/fonts/ionicons.ttf?v=1.5.2 (from https://host-demo.ru/templates/ritual77/css/ionicons.min.css)
+18:10:07	Error: 	"Not Found" (404) at link https://host-demo.ru/templates/ritual77/fonts/ionicons.svg?v=1.5.2 (from https://host-demo.ru/templates/ritual77/css/ionicons.min.css)
+18:10:07	Error: 	"Not Found" (404) at link https://host-demo.ru/feedback/img/loading.gif (from https://host-demo.ru/feedback/css/jquery.arcticmodal.css)
+18:10:07	Warning: 	File https://host-demo.ru/images/uslugi/voennyie-pohorony.svg converted from UCS2 to UTF-8 (old size: 3070 bytes, new size: 1541 bytes)
+18:10:07	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/images/uslugi/voennyie-pohorony.svg
+18:10:07	Warning: 	File https://host-demo.ru/images/uslugi/rassrochka.svg converted from UCS2 to UTF-8 (old size: 4246 bytes, new size: 2129 bytes)
+18:10:07	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/images/uslugi/rassrochka.svg
+18:10:07	Warning: 	File https://host-demo.ru/images/uslugi/socialnyie-pohorony.svg converted from UCS2 to UTF-8 (old size: 5102 bytes, new size: 2557 bytes)
+18:10:07	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/images/uslugi/socialnyie-pohorony.svg
+18:10:07	Warning: 	File https://host-demo.ru/images/uslugi/panihida.svg converted from UCS2 to UTF-8 (old size: 5888 bytes, new size: 2950 bytes)
+18:10:07	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/images/uslugi/panihida.svg
+18:10:07	Warning: 	File https://host-demo.ru/images/uslugi/morgi.svg converted from UCS2 to UTF-8 (old size: 2814 bytes, new size: 1413 bytes)
+18:10:07	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/images/uslugi/morgi.svg
+18:10:08	Warning: 	File https://host-demo.ru/images/uslugi/otpevanie.svg converted from UCS2 to UTF-8 (old size: 4944 bytes, new size: 2478 bytes)
+18:10:08	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/images/uslugi/otpevanie.svg
+18:10:08	Error: 	"Not Found" (404) at link https://host-demo.ru/raschjot-stoimosti-zakhoroneniya.html (from https://host-demo.ru/uslugi/organizatsiya-pokhoron.html)
+18:15:06	Warning: 	File https://host-demo.ru/images/uslugi/kolumbary.svg converted from UCS2 to UTF-8 (old size: 2448 bytes, new size: 1230 bytes)
+18:15:06	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/images/uslugi/kolumbary.svg
+18:15:06	Warning: 	File https://host-demo.ru/images/uslugi/svecha.svg converted from UCS2 to UTF-8 (old size: 4586 bytes, new size: 2299 bytes)
+18:15:06	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/images/uslugi/svecha.svg
+18:15:06	Warning: 	File https://host-demo.ru/images/uslugi/obryady.svg converted from UCS2 to UTF-8 (old size: 4528 bytes, new size: 2270 bytes)
+18:15:06	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/images/uslugi/obryady.svg
+18:15:06	Warning: 	File https://host-demo.ru/images/uslugi/pravo.svg converted from UCS2 to UTF-8 (old size: 9036 bytes, new size: 4524 bytes)
+18:15:06	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/images/uslugi/pravo.svg
+18:17:25	Warning: 	File https://host-demo.ru/templates/ritual77/svg/opisanie.svg converted from UCS2 to UTF-8 (old size: 4676 bytes, new size: 2344 bytes)
+18:17:25	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/templates/ritual77/svg/opisanie.svg
+18:17:25	Warning: 	File https://host-demo.ru/templates/ritual77/svg/haracteristiki.svg converted from UCS2 to UTF-8 (old size: 12408 bytes, new size: 6210 bytes)
+18:17:25	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/templates/ritual77/svg/haracteristiki.svg
+18:19:59	Warning: 	File https://host-demo.ru/templates/ritual77/svg/kremaciya.svg converted from UCS2 to UTF-8 (old size: 3578 bytes, new size: 1795 bytes)
+18:19:59	Warning: 	Warning: store application/octet-stream without scan: C:/copysite/Uslugi/host-demo.ru/templates/ritual77/svg/kremaciya.svg
+
+HTTrack Website Copier/3.49-2 mirror complete in 18 minutes 41 seconds : 2614 links scanned, 2599 files written (669404354 bytes overall) [435592114 bytes received at 388574 bytes/sec], 251945521 bytes transferred using HTTP compression in 840 files, ratio 6%, 63.7 requests per connection
+(14 errors, 86 warnings, 0 messages)
